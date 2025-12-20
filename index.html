@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adnan — Viva-Friendly Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">
+    <div class="logo">AD</div>
+    <div>
+      <h2 style="margin:0">Adnan</h2>
+      <small class="muted">Web Developer</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#home">হোম</a>
+    <a href="#about">আমার সম্পর্কে</a>
+    <a href="#education">শিক্ষা</a>
+    <a href="#projects">প্রজেক্ট</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+  <a class="cta" href="#contact">Hire Me</a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Hello, it's me <br><span style="color:var(--accent)">Adnan</span></h1>
+    <h3 class="muted">And I'm a <span class="typing" id="typed">Web Developer</span></h3>
+    <p class="muted">.“Skilled in problem-solving, software development, and building efficient digital solutions.”</p>
+    <div class="buttons" style="margin-top:20px">
+      <a class="btn btn-ghost" href="#projects">View Projects</a>
+      <a class="btn btn-ghost" download>Download CV</a>
+    </div>
+  </div>
+
+  <div class="profile-ring">
+    <div class="photo">
+      <img src="/images/adnan.jpeg" alt="Adnan photo">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="muted">
+    I’m Md. Farhan Monsur Adnan, a Computer Science and Engineering student with an interest in web design and frontend development. I focus on creating clean, responsive, and user-friendly digital solutions while continuously improving my technical and problem-solving skills.
+   
+  </p>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="proj">
+    <h3 style="color:var(--accent)">B.Sc. in CSE</h3>
+    <p class="muted">International Islamic University Chittagong (IIUC)</p>
+    <p class="muted">2024 - 2028</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Selected Projects</h2>
+  <div class="projects-grid">
+    <article class="proj" data-proj='{"title":"contact management system","desc":"Basic calculator with + - * /.","tech":["HTML","JavaScript"]}'>
+      <h3>contact management system</h3>
+      <div class="meta"><span class="chip">HTML/JS</span><button class="btn btn-ghost open">View</button></div>
+    </article>
+
+    <article class="proj" data-proj='{"title":"To-Do App","desc":"Add, remove, mark complete using LocalStorage.","tech":["JavaScript","LocalStorage"]}'>
+      <h3>To-Do App</h3>
+      <div class="meta"><span class="chip">JS</span><button class="btn btn-ghost open">View</button></div>
+    </article>
+
+    <article class="proj" data-proj='{"title":"Portfolio Site","desc":"This portfolio — simple and unique design.","tech":["HTML","CSS"]}'>
+      <h3>Portfolio</h3>
+      <div class="meta"><span class="chip">Design</span><button class="btn btn-ghost open">View</button></div>
+    </article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-grid">
+    <div class="proj">
+      <input id="cname" placeholder="Md. Adnan">
+      <input id="cemail" placeholder="farhanadnan1905@gmail.com">
+      <textarea id="cmsg" placeholder="Your Message"></textarea>
+      <button id="sendBtn" class="btn btn-primary">Send Message</button>
+      <div id="cnote" class="note"></div>
+    </div>
+    <aside>
+      <div class="proj">
+        <h3>Quick Info</h3>
+        <p class="muted">Email: <span style="color:var(--accent)">farhanadnan1905@gmail.com</span></p>
+        <p class="muted">Phone: 01537539543</p>
+        <p class="muted">Location: Chittagong, Bangladesh</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <small class="muted">© <span id="year"></span> Adnan — Built with HTML, CSS & JS</small>
+</footer>
+
+</div>
+
+<div id="modal" class="modal">
+  <div class="modal-card">
+    <button class="close" id="closeModal">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
