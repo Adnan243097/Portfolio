@@ -1,123 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adnan — Viva-Friendly Portfolio</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <title>Md. Farhan Monsur Adnan | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
+<body>/
 
-<body>
-<div class="wrap">
+<!-- Social Bar -->
+<div class="social-bar">
+  <a href="https://www.facebook.com/share/1GK7qxgRPA/" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/farhan-monsur-adnan-550b2a375" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+  <a href="https://github.com/Adnan243097" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-github"></i>
+  </a>
+</div>
 
-<header>
-  <div class="brand">
-    <div class="logo">AD</div>
-    <div>
-      <h2 style="margin:0">Adnan</h2>
-      <small class="muted">Web Developer</small>
-    </div>
-  </div>
-  <nav>
-    <a href="#home">হোম</a>
-    <a href="#about">আমার সম্পর্কে</a>
-    <a href="#education">শিক্ষা</a>
-    <a href="#projects">প্রজেক্ট</a>
-    <a href="#contact">যোগাযোগ</a>
-  </nav>
-  <a class="cta" href="#contact">Hire Me</a>
+<header class="header">
+  <h1>Md. Farhan Monsur Adnan</h1>
+  <p>Web Developer | CSE Student</p>
 </header>
 
-<main>
-<section id="home" class="hero">
-  <div>
-    <h1>Hello, it's me <br><span style="color:var(--accent)">Adnan</span></h1>
-    <h3 class="muted">And I'm a <span class="typing" id="typed">Web Developer</span></h3>
-    <p class="muted">.“Skilled in problem-solving, software development, and building efficient digital solutions.”</p>
-    <div class="buttons" style="margin-top:20px">
-      <a class="btn btn-ghost" href="#projects">View Projects</a>
-      <a class="btn btn-ghost" download>Download CV</a>
-    </div>
-  </div>
+<section class="hero">
+  <img src="images/adnan.jpeg" alt="Md. Farhan Monsur Adnan Portrait">
 
-  <div class="profile-ring">
-    <div class="photo">
-      <img src="images/adnan.jpeg" alt="Adnan photo">
-    </div>
+  <div class="hero-text">
+    <h2>Hello, I’m Adnan</h2>
+    <p>
+      Skilled in problem-solving, software development, and building efficient,
+      user-friendly digital solutions with modern web technologies.
+    </p>
+
+    <a class="btn" href="Adnan CV/Md Farhan Monsur Adnan .pdf" download>
+      Download CV
+    </a>
   </div>
 </section>
 
-<section id="about">
-  <h2 class="section-title">About Me</h2>
-  <p class="muted">
-    I’m Md. Farhan Monsur Adnan, a Computer Science and Engineering student with an interest in web design and frontend development. I focus on creating clean, responsive, and user-friendly digital solutions while continuously improving my technical and problem-solving skills.
-   
+<section class="section">
+  <h2>About Me</h2>
+  <p>
+    I’m Md. Farhan Monsur Adnan, a Computer Science and Engineering student
+    with a strong interest in web development and frontend design.
+    I enjoy creating clean, responsive, and interactive web interfaces.
   </p>
 </section>
 
-<section id="education">
-  <h2 class="section-title">Education</h2>
-  <div class="proj">
-    <h3 style="color:var(--accent)">B.Sc. in CSE</h3>
-    <p class="muted">International Islamic University Chittagong (IIUC)</p>
-    <p class="muted">2024 - 2028</p>
+<section class="section">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.Sc. in Computer Science & Engineering</h3>
+    <p>International Islamic University Chittagong (IIUC)</p>
+    <span>2024 – 2028</span>
   </div>
 </section>
 
-<section id="projects">
-  <h2 class="section-title">Selected Projects</h2>
-  <div class="projects-grid">
-    <article class="proj" data-proj='{"title":"contact management system","desc":"Basic calculator with + - * /.","tech":["HTML","JavaScript"]}'>
-      <h3>contact management system</h3>
-      <div class="meta"><span class="chip">HTML/JS</span><button class="btn btn-ghost open">View</button></div>
-    </article>
-
-    <article class="proj" data-proj='{"title":"To-Do App","desc":"Add, remove, mark complete using LocalStorage.","tech":["JavaScript","LocalStorage"]}'>
-      <h3>To-Do App</h3>
-      <div class="meta"><span class="chip">JS</span><button class="btn btn-ghost open">View</button></div>
-    </article>
-
-    <article class="proj" data-proj='{"title":"Portfolio Site","desc":"This portfolio — simple and unique design.","tech":["HTML","CSS"]}'>
-      <h3>Portfolio</h3>
-      <div class="meta"><span class="chip">Design</span><button class="btn btn-ghost open">View</button></div>
-    </article>
+<section class="section">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">Contact Management System</div>
+    <div class="card">To-Do App (LocalStorage)</div>
+    <div class="card">Personal Portfolio Website</div>
   </div>
 </section>
 
-<section id="contact">
-  <h2 class="section-title">Contact Me</h2>
-  <div class="contact-grid">
-    <div class="proj">
-      <input id="cname" placeholder="Md. Adnan">
-      <input id="cemail" placeholder="farhanadnan1905@gmail.com">
-      <textarea id="cmsg" placeholder="Your Message"></textarea>
-      <button id="sendBtn" class="btn btn-primary">Send Message</button>
-      <div id="cnote" class="note"></div>
+<section class="section">
+  <h2>Achievements & Publications</h2>
+  <div class="achievements">
+    <div class="card icon-card">
+      <i class="fas fa-trophy"></i>
+      <p class="tooltip">In future this section will be filled</p>
     </div>
-    <aside>
-      <div class="proj">
-        <h3>Quick Info</h3>
-        <p class="muted">Email: <span style="color:var(--accent)">farhanadnan1905@gmail.com</span></p>
-        <p class="muted">Phone: 01537539543</p>
-        <p class="muted">Location: Chittagong, Bangladesh</p>
-      </div>
-    </aside>
+    <div class="card icon-card">
+      <i class="fas fa-book-open"></i>
+      <p class="tooltip">In future this section will be filled</p>
+    </div>
   </div>
 </section>
-</main>
+
+<section class="section">
+  <h2>Contact Me</h2>
+  <form id="contactForm" class="card">
+    <input name="name" placeholder="Your Name" required>
+    <input name="email" type="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+
+    <button type="submit" class="btn">Submit</button>
+
+    <p id="formStatus"></p>
+  </form>
+</section>
 
 <footer>
-  <small class="muted">© <span id="year"></span> Adnan — Built with HTML, CSS & JS</small>
+  © <span id="year"></span> Md. Farhan Monsur Adnan  
+  <br>
+  <address>
+    Chittagong, Bangladesh | <a href="mailto:farhanadnan1905@gmail.com">farhanadnan1905@gmail.com</a> | 01537539543
+  </address>
 </footer>
-
-</div>
-
-<div id="modal" class="modal">
-  <div class="modal-card">
-    <button class="close" id="closeModal">✕</button>
-    <div id="modalBody"></div>
-  </div>
-</div>
 
 <script src="script.js"></script>
 </body>
