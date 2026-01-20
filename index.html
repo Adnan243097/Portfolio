@@ -5,51 +5,57 @@
   <title>Md. Farhan Monsur Adnan | Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google Font -->
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>/
+<body>
 
-<!-- Social Bar -->
+<!-- Particle + gradient background -->
+<canvas id="particles"></canvas>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-item">Home</a>
+    <a href="#projects" class="nav-item">Projects</a>
+    <a href="#achievements" class="nav-item">Achievements</a>
+    <a href="#publications" class="nav-item">Publications</a>
+    <a href="#hobbies" class="nav-item">Hobbies</a>
+    <a href="#contact" class="nav-item">Contact</a>
+    <button id="themeToggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+  </div>
+</nav>
+
+<!-- Social -->
 <div class="social-bar">
-  <a href="https://www.facebook.com/share/1GK7qxgRPA/" target="_blank" rel="noopener noreferrer">
-    <i class="fab fa-facebook-f"></i>
-  </a>
-  <a href="https://www.linkedin.com/in/farhan-monsur-adnan-550b2a375" target="_blank" rel="noopener noreferrer">
-    <i class="fab fa-linkedin-in"></i>
-  </a>
-  <a href="https://github.com/Adnan243097" target="_blank" rel="noopener noreferrer">
-    <i class="fab fa-github"></i>
-  </a>
+  <a href="https://www.facebook.com/share/1GK7qxgRPA/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://www.linkedin.com/in/farhan-monsur-adnan-550b2a375" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://github.com/Adnan243097" target="_blank"><i class="fab fa-github"></i></a>
 </div>
 
-<header class="header">
-  <h1>Md. Farhan Monsur Adnan</h1>
-  <p>Web Developer | CSE Student</p>
-</header>
-
-<section class="hero">
-  <img src="images/adnan.jpeg" alt="Md. Farhan Monsur Adnan Portrait">
-
-  <div class="hero-text">
-    <h2>Hello, I’m Adnan</h2>
-    <p>
-      Skilled in problem-solving, software development, and building efficient,
-      user-friendly digital solutions with modern web technologies.
-    </p>
-
-    <a class="btn" href="Adnan CV/Md Farhan Monsur Adnan .pdf" download>
-      Download CV
-    </a>
+<!-- Home Section -->
+<section id="home" class="section home-section framed">
+  <div class="hero">
+    <img src="images/adnan.jpeg" alt="Adnan">
+    <div class="hero-text">
+      <h1>Md. Farhan Monsur Adnan</h1>
+      <p id="typed"></p>
+      <p>
+        Skilled in problem-solving, software development, and building efficient,
+        user-friendly digital solutions with modern web technologies.
+      </p>
+      <div class="download-cv">
+        <a class="btn" href="Adnan CV/Md Farhan Monsur Adnan .pdf" download>
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="section">
+<!-- About Me -->
+<section id="about" class="section about-section framed">
   <h2>About Me</h2>
   <p>
     I’m Md. Farhan Monsur Adnan, a Computer Science and Engineering student
@@ -58,57 +64,84 @@
   </p>
 </section>
 
-<section class="section">
-  <h2>Education</h2>
-  <div class="card">
-    <h3>B.Sc. in Computer Science & Engineering</h3>
-    <p>International Islamic University Chittagong (IIUC)</p>
-    <span>2024 – 2028</span>
-  </div>
-</section>
-
-<section class="section">
+<!-- Projects -->
+<section id="projects" class="section projects-section framed">
   <h2>Projects</h2>
   <div class="projects">
-    <div class="card">Contact Management System</div>
-    <div class="card">To-Do App (LocalStorage)</div>
-    <div class="card">Personal Portfolio Website</div>
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="shine"></div>
+        <i class="fas fa-address-book project-icon"></i>
+        <h3>Contact Management System</h3>
+        <a href="https://github.com/Adnan243097/Contact-management-system" target="_blank">View Project</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="shine"></div>
+        <i class="fas fa-list-check project-icon"></i>
+        <h3>To-Do App (LocalStorage)</h3>
+        <a href="#" onclick="alert('Details will be added soon')">View Details</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="card-inner">
+        <div class="shine"></div>
+        <i class="fas fa-user project-icon"></i>
+        <h3>Personal Portfolio Website</h3>
+        <a href="https://github.com/Adnan243097/Portfolio" target="_blank">View Project</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="section">
-  <h2>Achievements & Publications</h2>
-  <div class="achievements">
-    <div class="card icon-card">
-      <i class="fas fa-trophy"></i>
-      <p class="tooltip">In future this section will be filled</p>
-    </div>
-    <div class="card icon-card">
-      <i class="fas fa-book-open"></i>
-      <p class="tooltip">In future this section will be filled</p>
-    </div>
+<!-- Achievements -->
+<section id="achievements" class="section achievements-section framed">
+  <h2>Achievements</h2>
+  <div class="card icon-card">
+    <i class="fas fa-trophy"></i>
+    <p>In future this section will be filled</p>
   </div>
 </section>
 
-<section class="section">
+<!-- Publications -->
+<section id="publications" class="section publications-section framed">
+  <h2>Publications</h2>
+  <div class="glass-card">
+    <i class="fas fa-brain pub-icon"></i>
+    <h3>Computational Intelligence on Health Care</h3>
+    <p>
+      Research on applying AI and computational intelligence techniques
+      to improve healthcare systems and decision-making.
+    </p>
+  </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies" class="section hobbies-section framed">
+  <h2>Hobbies</h2>
+  <div class="projects">
+    <div class="card"><i class="fas fa-cricket-bat-ball"></i> Playing Cricket</div>
+    <div class="card"><i class="fas fa-book"></i> Reading Books</div>
+    <div class="card"><i class="fas fa-brain"></i> Problem Solving</div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact-section framed">
   <h2>Contact Me</h2>
   <form id="contactForm" class="card">
     <input name="name" placeholder="Your Name" required>
     <input name="email" type="email" placeholder="Your Email" required>
     <textarea name="message" placeholder="Your Message" required></textarea>
-
-    <button type="submit" class="btn">Submit</button>
-
+    <button type="submit" class="btn">Send Message</button>
     <p id="formStatus"></p>
   </form>
 </section>
 
-<footer>
+<footer class="framed">
   © <span id="year"></span> Md. Farhan Monsur Adnan  
-  <br>
-  <address>
-    Chittagong, Bangladesh | <a href="mailto:farhanadnan1905@gmail.com">farhanadnan1905@gmail.com</a> | 01537539543
-  </address>
+  <br> Chittagong, Bangladesh
 </footer>
 
 <script src="script.js"></script>
