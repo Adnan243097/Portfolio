@@ -6,6 +6,7 @@ This portfolio represents my technical abilities, creativity, and academic journ
 You can explore the live version of my portfolio here:
 👉 https://adnan243097.github.io/Portfolio/
 This live link always reflects the most recent version of my portfolio.
+Figma link:https://www.figma.com/design/t9rXBA7B1VFE85tOJ9DilG/my-portfolio-website?node-id=0-1&p=f&t=0CQvA5cfKkiKO1Du-0
 
 ✨ Key Highlights
 The portfolio includes the following sections:
